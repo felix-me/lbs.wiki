@@ -1,1 +1,0 @@
-This is the planning section of lbs!
